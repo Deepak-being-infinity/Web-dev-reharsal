@@ -26,8 +26,8 @@ function toggleUser() {
     userGender.innerHTML=users[id].gender;
 };
 
-function randomUser() {
-    fetch("https://randomuser.me/api")
+async function randomUser() {
+    await fetch("https://randomuser.me/api")
         .then(function(res){
             return res.json();
         })
