@@ -7,8 +7,24 @@
     <link rel="stylesheet" href="./index.css">
 </head>
 <body>
-    <h1>Hello, world!</h1>
+    <!-- <h1>Hello, world!</h1> -->
+     <div class="navbar">
+        <a href="/" target="_blank">Home</a>
+        <a href="./src/manage-users.html" target="_blank">Manage Users</a>
+        <a href="./src/codeforces-stats.html" target="_blank">Codeforces stats</a>
+        <a href="./src/leetcode-stats.html" target="_blank">Leetcode stats</a>
+        <a href="./src/ask-gemini.html" target="_blank">Ask Gemini</a>
+        <a href="./src/quip-posts.html" target="_blank">Quip posts</a>
+     </div>
+    <div class="card">
+        <img id="user-image" src="./src/john.png" alt="userimage">
+        <h3 id="user-name">John Doe</h3>
+        <p id="user-gender">Male</p>
 
+        <button onclick="toggleUser()">Toggle User</button>
+        <br>
+        <button onclick="randomUser()">Random User</button>
+    </div>
     <script src="./index.js"></script>
 </body>
 </html>
